@@ -9,6 +9,8 @@ export const SITE = {
   repo: "https://github.com/qingye-lab/qingye-ui",
   branch: "main",
   base: "https://ui.xflux.cc",
+  authorUrl: "https://yanqing.li",
+  authorDomain: "yanqing.li",
 } as const;
 
 export const siteUrl = (path = PATHS.home as string, locale: DocsLocale = "zh") => `${SITE.base}${localePath(path, locale)}`;
